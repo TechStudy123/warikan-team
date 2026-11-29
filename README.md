@@ -8,3 +8,4 @@ GitHub Actions 入門 第10章のハンズオンで、「配属先のチーム�
 - `tests/` … テスト
 - `.github/workflows/` … ワークフロー（4本）
 - `rulesets/main.json` … このリポジトリで使っているルールセット（Settings → 左の Rulesets → Rulesets の New ruleset → Import a ruleset で読み込む）
+読む順番: 一覧と最近の実行 → on → jobs と needs → 権限とシークレット → 部品 → 必須のチェック
